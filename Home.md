@@ -1,6 +1,6 @@
 Welcome to the learning wiki!
 
-class PhoneNumber { ... };
+    class PhoneNumber { ... };
 class ABEntry { // ABEntry = “Address Book Entry”
 public:
 ABEntry(const std::string& name, const std::string& address,
